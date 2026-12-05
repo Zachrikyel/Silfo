@@ -1,1 +1,11 @@
 /target
+/dist
+*.session
+accounts.conf
+.env
+
+# Herramientas de agentes locales (no forman parte del producto)
+/.agents/
+/.serena/
+/.opencode/
+skills-lock.json

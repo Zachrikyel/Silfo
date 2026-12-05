@@ -1,0 +1,22 @@
+Silfo — kit de identidad (v1)
+
+Paleta
+  Azul marino  #080A1C   fondo
+  Zafiro       #0E52CB   cuerpo del colibri y aro
+  Azul claro   #4086FC   alas
+  Turquesa     #27C7C0   garganta (acento)
+  Texto claro  #EAF0FF   nombre sobre fondo oscuro
+
+Archivos
+  silfo-symbol.svg             colibri solo, fondo transparente
+  silfo-symbol-on-dark.svg     colibri sobre azul marino (logo principal)
+  silfo-icon.svg               circulo con aro azul (burbuja maestra, iconos >= 64 px)
+  silfo-icon-small.svg         version con aro mas grueso y colibri mas grande (16-48 px, favicon)
+  org.zachrikyel.silfo.svg     copia de silfo-icon.svg con el nombre del APP_ID (icono de GTK/KDE)
+  silfo-logo-dark.svg          logo horizontal con nombre, para fondos oscuros
+  silfo-logo-light.svg         logo horizontal con nombre, para fondos claros
+  favicon.ico                  16, 32, 48 y 256 px
+  png/                         exportaciones PNG
+
+Tipografia del nombre: Inter SemiBold (licencia OFL), convertida a curvas: no hace falta instalarla.
+El colibri esta trazado a partir de una imagen generada con IA; revisa su estado de derechos segun la herramienta que uses.
